@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You 💖</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ffb6c1, #ffe4e1);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+    }
+
+    .card {
+      background: white;
+      padding: 30px 25px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+      width: 300px;
+    }
+
+    h1 {
+      color: #e6005c;
+      font-size: 22px;
+    }
+
+    p {
+      color: #555;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .heart {
+      font-size: 60px;
+      cursor: pointer;
+      animation: beat 1.2s infinite;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 15px;
+      margin-top: 15px;
+      display: none;
+      animation: fadeIn 1s ease;
+    }
+
+    @keyframes beat {
+      0%,100% { transform: scale(1); }
+      50% { transform: scale(1.15); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 8px 18px;
+      border: none;
+      border-radius: 20px;
+      background: #ff4d6d;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>ang ganda mo</h1>
+    <p>kaso ansungit mo eh 🙄</p>
+
+    <div class="heart" onclick="showPic()">❤️</div>
+    <button onclick="showPic()">pindutin mo 'to beh</button>
+
+    <!-- Palitan mo ang filename -->
+    <img id="pic" src= "https://i.postimg.cc/zDWwXSKg/1770189346075.jpg" alt= >
+    
+  </div>
+</div>
+  </div>
+
+  <script>
+    function showPic() {
+      document.getElementById("pic").style.display = "block";
+      function showMsg(){
+      document.getElementById("msg").style.display = "block";
+      
+    }
+    }
+  </script>
+  <script>
+    
+    
+</body>
+</html>
+
+
+
+</body>
+</html>
